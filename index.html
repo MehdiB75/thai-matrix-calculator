@@ -5,13 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ma calculatrice Matrix Thaï</title>
   <meta name="color-scheme" content="dark">
+  <meta name="description" content="Une calculatrice vert pomme sur une pluie de caractères thaïs façon Matrix.">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
   <link rel="stylesheet" href="calculatrice.css">
   <script src="calculatrice.js" defer></script>
 </head>
 <body>
   <canvas id="matrix" aria-hidden="true"></canvas>
 
-  <button type="button" class="pause" id="pause" aria-pressed="false" data-i18n="pause" data-i18n-aria="pauseAria">Pause</button>
+  <header>
+    <button type="button" class="pause" id="pause" aria-pressed="false" data-i18n="pause" data-i18n-aria="pauseAria">Pause</button>
+  </header>
 
   <main class="calculator">
     <h1 class="sr-only" data-i18n="titre">Ma calculatrice Matrix Thaï</h1>
