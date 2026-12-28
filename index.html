@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma calculatrice Matrix Thaï</title>
+  <meta name="color-scheme" content="dark">
+  <link rel="stylesheet" href="calculatrice.css">
+  <script src="calculatrice.js" defer></script>
+</head>
+<body>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+
+  <button type="button" class="pause" id="pause" aria-pressed="false" data-i18n="pause" data-i18n-aria="pauseAria">Pause</button>
+
+  <main class="calculator">
+    <h1 class="sr-only" data-i18n="titre">Ma calculatrice Matrix Thaï</h1>
+    <output id="screen" class="calculator-screen" data-i18n-aria="ecran" aria-label="Résultat du calcul"></output>
+
+    <div class="calculator-keys">
+      <button type="button" class="key clear" onclick="clearScreen()" data-i18n-aria="effacer">C</button>
+      <button type="button" class="key operator" onclick="appendValue('/')" data-i18n-aria="diviser">&divide;</button>
+      <button type="button" class="key operator" onclick="appendValue('*')" data-i18n-aria="multiplier">&times;</button>
+      <button type="button" class="key operator" onclick="appendValue('-')" data-i18n-aria="moins">&minus;</button>
+
+      <button type="button" class="key" onclick="appendValue('7')">7</button>
+      <button type="button" class="key" onclick="appendValue('8')">8</button>
+      <button type="button" class="key" onclick="appendValue('9')">9</button>
+      <button type="button" class="key operator" onclick="appendValue('+')" data-i18n-aria="plus">+</button>
+
+      <button type="button" class="key" onclick="appendValue('4')">4</button>
+      <button type="button" class="key" onclick="appendValue('5')">5</button>
+      <button type="button" class="key" onclick="appendValue('6')">6</button>
+      <button type="button" class="key equal" onclick="calculate()" data-i18n-aria="egal">=</button>
+
+      <button type="button" class="key" onclick="appendValue('1')">1</button>
+      <button type="button" class="key" onclick="appendValue('2')">2</button>
+      <button type="button" class="key" onclick="appendValue('3')">3</button>
+      <button type="button" class="key zero" onclick="appendValue('0')">0</button>
+      <button type="button" class="key" onclick="appendValue('.')" data-i18n-aria="point">.</button>
+    </div>
+  </main>
+</body>
+</html>
